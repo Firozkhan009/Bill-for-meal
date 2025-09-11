@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Main layout for Bill for Meal app.
+    Uses a vertical LinearLayout centered on the screen.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!-- TextView showing per-person result, initially hidden -->
+    <TextView
+        android:id="@+id/resultText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="32sp"
+        android:visibility="gone"
+        android:text="Per person: $0.00"/>
+
+    <!-- EditText for entering the total bill amount -->
+    <EditText
+        android:id="@+id/billAmountInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Bill Amount"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="16dp"/>
+
+    <!-- EditText for entering the number of diners (optional) -->
+    <EditText
+        android:id="@+id/dinersInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Number of Diners"
+        android:inputType="number"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Horizontal LinearLayout containing tip buttons -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="24dp">
+
+        <!-- Button for 15% tip -->
+        <Button
+            android:id="@+id/tip15"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15%"/>
+
+        <!-- Button for 20% tip, with spacing from previous button -->
+        <Button
+            android:id="@+id/tip20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20%"
+            android:layout_marginStart="16dp"/>
+
+        <!-- Button for 25% tip, with spacing from previous button -->
+        <Button
+            android:id="@+id/tip25"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="25%"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+</LinearLayout>
